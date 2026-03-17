@@ -10,14 +10,14 @@
     "type": "library",
     "authors": [
         {
-            "name": "Andrés Santibáñez",
+            "name": "Andr\u00e9s Santib\u00e1\u00f1ez",
             "email": "santibanez.andres@gmail.com",
             "role": "Developer"
         }
     ],
     "require": {
         "php": "^8.0",
-        "illuminate/support": "^8.0|^9.0|^10.0|^11.0|^12.0"
+        "illuminate/support": "^8.0|^9.0|^10.0|^11.0|^12.0|^13.0"
     },
     "require-dev": {
         "orchestra/testbench": "^5.0|^6.0|^7.0|^8.0|^9.0|^10.0",
